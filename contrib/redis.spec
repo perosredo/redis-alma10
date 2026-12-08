@@ -1,7 +1,7 @@
 # Redis 8.2.1 for EPEL 10
 # Based on stable release tarball
 
-%global upstream_ver    8.10.4
+%global upstream_ver    8.10.5
 %global redis_user      redis
 %global redis_group     %{redis_user}
 
@@ -150,6 +150,9 @@ exit 0
 %{_includedir}/%{name}module.h
 
 %changelog
+* Tue Dec 08 2026 Petar Sredojevic <petar@sredojevic.ca> - 8.10.5-1
+- Update to upstream 8.10.5 (automated)
+
 * Sat Dec 05 2026 Petar Sredojevic <petar@sredojevic.ca> - 8.10.4-1
 - Update to upstream 8.10.4 (automated)
 
